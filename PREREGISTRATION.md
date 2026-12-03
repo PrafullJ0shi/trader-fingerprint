@@ -39,12 +39,12 @@ A position episode starts at a fill with start position 0 and is closed by the f
 
 ## Blind test of identity
 
-1. Pools of wallets are drawn from the sorted list of eligible wallets with `random.Random(20261204)`: 50 disjoint pools of 100 and 10 disjoint pools of 1,000 (drawn separately, so the two sets can overlap each other but not themselves). Pool files are written, hashed (SHA-256) and committed before any scoring.
+1. Pools of wallets are drawn from the sorted list of eligible wallets with `random.Random(20261204)`: 50 disjoint pools of 100 and 10 disjoint pools of 1,000 (drawn separately, so the two sets can overlap each other but not themselves). The pool file is written and its SHA-256 is committed before any scoring. The file itself is not published, because it lists full wallet addresses and this repo shows short addresses only. It is rebuilt exactly by `fingerprint build` (sorted eligible list plus the seed), and the committed hash checks the rebuild.
 2. For each pool, the candidates are the window-A fingerprints. Each wallet's window-B fingerprint is the query, with the address removed and the order shuffled. The distance is Euclidean on the standardised, group-scaled vectors. Rank 1 is the nearest.
 3. Reported: share of queries whose true wallet ranks first and in the top 5, against chance (1/N and 5/N), with a 95% bootstrap interval over pools. Median rank.
 4. Controls: the same test with an activity-only fingerprint (the volume group and the size group), and with the hours group alone. If the full fingerprint does not beat the activity-only one, the report says style adds nothing beyond how big and busy a wallet is.
 5. Secondary: one run with all eligible wallets as a single pool.
-6. The matching code (`features.py`, `match.py`, `scripts/blind_test.py`), `data/pools.json` and this file are hashed into `locks/SHA256SUMS`, committed and pushed before scoring. The commit time is the timestamp.
+6. The matching code (`features.py`, `match.py`, `scripts/blind_test.py`), `work/pools.json` and this file are hashed into `locks/SHA256SUMS`, committed and pushed before scoring. The commit time is the timestamp.
 
 "The fingerprint identifies wallets" is claimed only if the top-1 rate in the 1,000-wallet test has a lower interval bound at least 10 times chance. Otherwise the report says it does not.
 
@@ -84,4 +84,4 @@ Leverage, funding, account equity, wallets with fewer than 50 fills in a window,
 
 ## Changes after the fact
 
-None yet. Any later change is listed here with its date and reason.
+- 2026-12-04, before any scoring: the pool file is kept out of the repo (full addresses), and only its hash is committed. This text above was edited for that. Any later change is listed here with its date and reason.

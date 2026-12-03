@@ -1,0 +1,48 @@
+{
+ "wallets_seen_a": 170141,
+ "wallets_seen_b": 192674,
+ "eligible": 24082,
+ "top_coins": [
+  "BTC",
+  "ETH",
+  "HYPE",
+  "ZEC",
+  "SOL",
+  "NEAR",
+  "PUMP",
+  "XRP",
+  "XMR",
+  "ENA",
+  "kPEPE",
+  "WLD",
+  "LIT",
+  "BNB",
+  "UNI",
+  "ZRO",
+  "XPL",
+  "SUI",
+  "VVV",
+  "AAVE",
+  "ARB",
+  "LINK",
+  "CRV",
+  "DOGE",
+  "ONDO",
+  "STRK",
+  "TRX",
+  "TAO",
+  "FARTCOIN",
+  "PONS"
+ ],
+ "window_a": [
+  "2026-10-19",
+  "2026-11-02"
+ ],
+ "window_b": [
+  "2026-11-03",
+  "2026-11-17"
+ ],
+ "n_features": 79,
+ "pools_100": 50,
+ "pools_1000": 10
+}
