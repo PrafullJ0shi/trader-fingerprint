@@ -1,0 +1,16 @@
+{
+  "arch-fp": {"text": "style only, never profit", "seed": 3},
+  "arch-blind": {"text": "names hidden, then ranked", "seed": 5},
+  "blind-chance": {"text": "chance is 1 in 100", "seed": 4},
+  "blind-activity": {"text": "volume alone gets far less", "seed": 6},
+  "atlas-note": {"text": "the groups blend together", "seed": 9},
+  "a1": {"text": "balanced swing", "seed": 1},
+  "a2": {"text": "intraday", "seed": 1},
+  "a3": {"text": "majors heavy intraday", "seed": 4},
+  "a4": {"text": "swing", "seed": 1},
+  "a5": {"text": "active passive balanced swing", "seed": 1},
+  "a6": {"text": "active intraday", "seed": 1},
+  "a7": {"text": "balanced scalper", "seed": 1},
+  "a8": {"text": "active swing", "seed": 1},
+  "banner-note": {"text": "same hand, new window", "seed": 8}
+}
