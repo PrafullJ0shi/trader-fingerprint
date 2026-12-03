@@ -154,7 +154,7 @@ class Scaler:
         xv = x.fillna(pd.Series(fill, index=cols))
         lo, hi = xv.quantile(0.01).to_numpy(), xv.quantile(0.99).to_numpy()
         xc = xv.clip(lower=lo, upper=hi, axis=1)
-        mu, sd = xc.mean().to_numpy(), xc.std(ddof=0).to_numpy()
+        mu, sd = xc.mean().to_numpy().copy(), xc.std(ddof=0).to_numpy().copy()
         sd[sd < 1e-9] = 1.0
         counts = pd.Series([group_of(c) for c in cols]).value_counts()
         gscale = np.array([1.0 / np.sqrt(counts[group_of(c)]) for c in cols])

@@ -85,3 +85,4 @@ Leverage, funding, account equity, wallets with fewer than 50 fills in a window,
 ## Changes after the fact
 
 - 2026-12-04, before any scoring: the pool file is kept out of the repo (full addresses), and only its hash is committed. This text above was edited for that. Any later change is listed here with its date and reason.
+- 2026-12-04, before any scoring: the first scoring attempt crashed on a read-only array in `features.py` before computing any rank. The one-line fix (copy the array) is committed and the locks are re-hashed. No result had been seen.
