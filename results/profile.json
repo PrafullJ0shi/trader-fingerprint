@@ -1,0 +1,294 @@
+{
+ "archetypes": [
+  {
+   "archetype": "balanced swing",
+   "prereg_rule_name": "hedger 1",
+   "wallets": 4889,
+   "fills_per_day": 12.133333333333333,
+   "median_fill_usd": 27.86261537883329,
+   "long_share": 0.5260163082965231,
+   "closed_under_1h": 0.10344827586206896,
+   "not_closed_same_day": 0.5,
+   "non_major_share": 0.907945423193192,
+   "hour_entropy": 0.8602242414250462,
+   "maker_share": 0.0
+  },
+  {
+   "archetype": "intraday",
+   "prereg_rule_name": "casual mixed 1",
+   "wallets": 4667,
+   "fills_per_day": 11.199999999999998,
+   "median_fill_usd": 294.5983669323121,
+   "long_share": 0.6215529651972589,
+   "closed_under_1h": 0.32432432432432434,
+   "not_closed_same_day": 0.2857142857142857,
+   "non_major_share": 0.6609962808703588,
+   "hour_entropy": 0.7548105272357728,
+   "maker_share": 0.004310344827586207
+  },
+  {
+   "archetype": "majors-heavy intraday",
+   "prereg_rule_name": "casual mixed 2",
+   "wallets": 4137,
+   "fills_per_day": 11.733333333333334,
+   "median_fill_usd": 178.8777093108284,
+   "long_share": 0.6495777647777672,
+   "closed_under_1h": 0.26666666666666666,
+   "not_closed_same_day": 0.3103448275862069,
+   "non_major_share": 0.4887858230723776,
+   "hour_entropy": 0.8334587052991034,
+   "maker_share": 0.0
+  },
+  {
+   "archetype": "swing",
+   "prereg_rule_name": "swing trader 1",
+   "wallets": 3200,
+   "fills_per_day": 9.266666666666667,
+   "median_fill_usd": 266.24404775109844,
+   "long_share": 0.832650041884939,
+   "closed_under_1h": 0.14285714285714285,
+   "not_closed_same_day": 0.5,
+   "non_major_share": 0.7835195662462315,
+   "hour_entropy": 0.7373198924365831,
+   "maker_share": 0.22388059701492538
+  },
+  {
+   "archetype": "active passive balanced swing",
+   "prereg_rule_name": "hedger 2",
+   "wallets": 3063,
+   "fills_per_day": 67.66666666666666,
+   "median_fill_usd": 46.4280919488679,
+   "long_share": 0.45846638214835345,
+   "closed_under_1h": 0.0,
+   "not_closed_same_day": 0.9464285714285714,
+   "non_major_share": 0.9215056302222216,
+   "hour_entropy": 0.913201306283618,
+   "maker_share": 0.8275862068965517
+  },
+  {
+   "archetype": "active intraday",
+   "prereg_rule_name": "casual mixed 3",
+   "wallets": 2776,
+   "fills_per_day": 68.83332526230784,
+   "median_fill_usd": 550.7678192425772,
+   "long_share": 0.7283039341694406,
+   "closed_under_1h": 0.2222222222222222,
+   "not_closed_same_day": 0.4117647058823529,
+   "non_major_share": 0.6189352975038478,
+   "hour_entropy": 0.7402646799421266,
+   "maker_share": 0.09498311721102357
+  },
+  {
+   "archetype": "balanced scalper",
+   "prereg_rule_name": "hedger 3",
+   "wallets": 712,
+   "fills_per_day": 25.69997838304323,
+   "median_fill_usd": 93.7908500788431,
+   "long_share": 0.5752308380606735,
+   "closed_under_1h": 0.9953266946191475,
+   "not_closed_same_day": 0.0,
+   "non_major_share": 1.0,
+   "hour_entropy": 0.7379264272771209,
+   "maker_share": 0.3625578079159219
+  },
+  {
+   "archetype": "active swing",
+   "prereg_rule_name": "swing trader 2",
+   "wallets": 638,
+   "fills_per_day": 141.49968197844115,
+   "median_fill_usd": 50.74771521744681,
+   "long_share": 0.7858782032968227,
+   "closed_under_1h": 0.015625,
+   "not_closed_same_day": 0.6666666666666666,
+   "non_major_share": 0.789577496825118,
+   "hour_entropy": 0.8320067317335866,
+   "maker_share": 0.014582097774769709
+  }
+ ],
+ "same_archetype_a_to_b": 0.6707499377128145,
+ "usefulness": {
+  "overall_profitable_b": 0.27755169836392324,
+  "per_archetype": [
+   {
+    "archetype": "balanced swing",
+    "n": 4889,
+    "profitable_b": 0.32624258539578643,
+    "ci95": [
+     0.31324125989594465,
+     0.3395167611280754
+    ],
+    "gap_pp": 4.8690887031863195,
+    "median_bps_b": -12.500800574628515,
+    "spearman_a_b_bps": 0.09583045139350209
+   },
+   {
+    "archetype": "intraday",
+    "n": 4667,
+    "profitable_b": 0.2466252410542104,
+    "ci95": [
+     0.23447004552711262,
+     0.25919721991815525
+    ],
+    "gap_pp": -3.0926457309712827,
+    "median_bps_b": -13.432989210144425,
+    "spearman_a_b_bps": 0.10425867342805646
+   },
+   {
+    "archetype": "majors-heavy intraday",
+    "n": 4137,
+    "profitable_b": 0.12980420594633793,
+    "ci95": [
+     0.11990507978444431,
+     0.14039021863991463
+    ],
+    "gap_pp": -14.774749241758531,
+    "median_bps_b": -21.035447696345347,
+    "spearman_a_b_bps": 0.22923833665249888
+   },
+   {
+    "archetype": "swing",
+    "n": 3200,
+    "profitable_b": 0.32375,
+    "ci95": [
+     0.30775756624462974,
+     0.34016510259143257
+    ],
+    "gap_pp": 4.619830163607674,
+    "median_bps_b": -21.971318596346663,
+    "spearman_a_b_bps": 0.09505574097224033
+   },
+   {
+    "archetype": "active passive balanced swing",
+    "n": 3063,
+    "profitable_b": 0.3682664054848188,
+    "ci95": [
+     0.35135964134212666,
+     0.38550319500390445
+    ],
+    "gap_pp": 9.071470712089557,
+    "median_bps_b": -12.859751954922432,
+    "spearman_a_b_bps": 0.4392851433397066
+   },
+   {
+    "archetype": "active intraday",
+    "n": 2776,
+    "profitable_b": 0.2507204610951009,
+    "ci95": [
+     0.2349487726680478,
+     0.2671811328632603
+    ],
+    "gap_pp": -2.6831237268822363,
+    "median_bps_b": -23.83190199037397,
+    "spearman_a_b_bps": 0.15650128458586993
+   },
+   {
+    "archetype": "balanced scalper",
+    "n": 712,
+    "profitable_b": 0.48174157303370785,
+    "ci95": [
+     0.4452354850142976,
+     0.5184436305889307
+    ],
+    "gap_pp": 20.41898746697846,
+    "median_bps_b": -0.571693431246134,
+    "spearman_a_b_bps": 0.4156806339972136
+   },
+   {
+    "archetype": "active swing",
+    "n": 638,
+    "profitable_b": 0.3103448275862069,
+    "ci95": [
+     0.27567042947705933,
+     0.3472895033163277
+    ],
+    "gap_pp": 3.2793129222283666,
+    "median_bps_b": -25.508070575088233,
+    "spearman_a_b_bps": 0.05385712601420644
+   }
+  ],
+  "largest_gap_pp": 20.41898746697846,
+  "permutation_p": 0.0004997501249375312,
+  "permutation_gap_95th_pp": 3.749532357965041,
+  "spearman_a_b_bps_all": 0.18345412879707104,
+  "spearman_a_b_net_usd_all": 0.2142748223854131,
+  "claim_predicts_later_profit": true
+ },
+ "labels": {
+  "wallets_seen_30d": 257982,
+  "profitable_30d_net_ge_1000": 7328,
+  "lost_charm": 1860,
+  "lost_charm_among_eligible": 1641,
+  "one_hit_wonder": 5325,
+  "one_hit_by_two_orders": 4284,
+  "one_hit_by_one_day": 4645,
+  "one_hit_among_eligible": 1465,
+  "both_labels": 365,
+  "context_early_winners": 3569,
+  "context_share_early_winners_negative_in_b": 0.5502942000560381,
+  "context_share_all_wallets_negative_in_b_same_min_fills": 0.7198642852570258,
+  "rule_lost_charm": "net A >= 1000 USD and net B <= -250 USD, >= 50 fills in each",
+  "rule_one_hit": "net 30d >= 1000 USD and (best 2 orders or best day) >= 60% of it",
+  "one_hit_share_of_profitable": 0.7266648471615721
+ },
+ "labels_by_archetype": {
+  "active passive balanced swing": {
+   "n": 3063,
+   "lost_charm": 212,
+   "one_hit": 175
+  },
+  "active intraday": {
+   "n": 2776,
+   "lost_charm": 572,
+   "one_hit": 439
+  },
+  "majors-heavy intraday": {
+   "n": 4137,
+   "lost_charm": 61,
+   "one_hit": 52
+  },
+  "swing": {
+   "n": 3200,
+   "lost_charm": 392,
+   "one_hit": 295
+  },
+  "intraday": {
+   "n": 4667,
+   "lost_charm": 267,
+   "one_hit": 327
+  },
+  "balanced swing": {
+   "n": 4889,
+   "lost_charm": 13,
+   "one_hit": 35
+  },
+  "active swing": {
+   "n": 638,
+   "lost_charm": 117,
+   "one_hit": 106
+  },
+  "balanced scalper": {
+   "n": 712,
+   "lost_charm": 7,
+   "one_hit": 36
+  }
+ },
+ "owners": {
+  "mutual_nn_pairs_a": 3380,
+  "mutual_nn_pairs_b": 3488,
+  "mutual_in_both": 442,
+  "flagged_pairs": 218,
+  "wallets_in_flagged_pairs": 436,
+  "anecdote_pair": {
+   "found": true,
+   "eligible": true,
+   "hourly_cosine": 0.7397100904412708,
+   "fingerprint_distance_a": 1.999835326163249,
+   "rank_of_other_wallet_by_distance_a": 15
+  }
+ },
+ "seconds": 35.1,
+ "pca_explained": [
+  0.13513100533535852,
+  0.106698208518197
+ ]
+}
