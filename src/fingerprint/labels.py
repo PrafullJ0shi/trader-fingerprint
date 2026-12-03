@@ -43,3 +43,32 @@ def name_archetype(c: dict) -> str:
     if 1.0 - c.get("coin_BTC", 0) - c.get("coin_ETH", 0) >= 0.7:
         return "degen"
     return "casual mixed"
+
+
+def name_v2(c: dict) -> str:
+    """Descriptive name written AFTER the centroids were seen (see AFTER_SCORING.md).
+
+    Order: active, passive, bias, coin mix, tempo.
+    """
+    parts = []
+    fills_day = 10 ** c["vol_log_fills_day"]
+    if fills_day >= 50:
+        parts.append("active")
+    if c["bias_maker_share"] >= 0.5:
+        parts.append("passive")
+    if c["bias_long_share"] >= 0.75:
+        parts.append("long-biased")
+    elif 0.4 <= c["bias_long_share"] <= 0.6:
+        parts.append("balanced")
+    nm = 1.0 - c.get("coin_BTC", 0) - c.get("coin_ETH", 0)
+    if nm >= 0.85:
+        parts.append("altcoin")
+    elif nm < 0.55:
+        parts.append("majors-heavy")
+    if c["hold_lt1m"] + c["hold_1m_1h"] >= 0.6:
+        parts.append("scalper")
+    elif c["hold_unclosed"] >= 0.5:
+        parts.append("swing")
+    else:
+        parts.append("intraday")
+    return " ".join(parts)
